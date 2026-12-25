@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://amrragap906-png.github.io/sitemap.xml
